@@ -287,16 +287,16 @@
   },
   {
     "month": "2026-11",
-    "productionKwh": 330.59,
-    "selfConsumedKwh": 298.53,
-    "exportedKwh": 29.04,
-    "gridPurchaseKwh": 709.88,
+    "productionKwh": 387.09,
+    "selfConsumedKwh": 353.96,
+    "exportedKwh": 29.17,
+    "gridPurchaseKwh": 1400,
     "electricityPrice": 0.3165,
     "feedInTariff": 0.1,
     "neighborExportKwh": 0,
     "solarsplitTariff": 0.2,
     "solarsplitServiceFee": 0.0325,
-    "evChargingKwh": 267.5
+    "evChargingKwh": 384.93
   },
   {
     "month": "2026-12",
